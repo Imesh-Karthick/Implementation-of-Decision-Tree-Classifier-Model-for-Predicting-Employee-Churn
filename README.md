@@ -122,7 +122,12 @@ display(importances)
 ```
 
 ## Output:
-![decision tree classifier model](sam.png)
+<img width="1242" height="536" alt="image" src="https://github.com/user-attachments/assets/6e904b5b-db2f-4e25-9a15-ba8afe2fec72" />
+<img width="1132" height="630" alt="image" src="https://github.com/user-attachments/assets/0a12586d-3527-473a-8df5-79076b25e367" />
+<img width="733" height="333" alt="image" src="https://github.com/user-attachments/assets/a476edb2-75b9-47ca-9fc5-0df539b416db" />
+<img width="862" height="528" alt="image" src="https://github.com/user-attachments/assets/951acb90-b719-4809-8800-2664b398479d" />
+<img width="237" height="221" alt="image" src="https://github.com/user-attachments/assets/28104f1c-9ce2-44cc-8af6-ae70ac79a9a1" />
+
 
 
 ## Result:
